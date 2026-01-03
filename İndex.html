@@ -3,143 +3,199 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Grand Bazaar Global | Technical Supply Solutions</title>
+    <title>Grand Bazaar Global | Premium Teknik Malzemeler</title>
+    
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
     <style>
         body { font-family: 'Inter', sans-serif; }
-        .gbg-gradient { background: linear-gradient(90deg, #0f172a 0%, #1e293b 100%); }
+        /* Özel GBG Kurumsal Renkler */
+        .bg-gbg-navy { background-color: #0f172a; } /* Lacivert */
+        .text-gbg-navy { color: #0f172a; }
+        .bg-gbg-steel { background-color: #cbd5e1; } /* Çelik Grisi */
     </style>
 </head>
-<body class="bg-gray-50 text-gray-800">
+<body class="bg-slate-50 text-slate-800 antialiased">
 
-    <nav class="gbg-gradient text-white shadow-lg sticky top-0 z-50">
-        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
-            <div class="flex items-center space-x-2">
-                <div class="w-10 h-10 bg-blue-500 rounded flex items-center justify-center font-bold text-xl">G</div>
-                <div>
-                    <h1 class="text-xl font-bold tracking-tight">GRAND BAZAAR GLOBAL</h1>
-                    <p class="text-xs text-gray-400">Premium Technical Supplies</p>
+    <nav class="bg-gbg-navy text-white shadow-xl sticky top-0 z-50 border-b border-slate-700">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center shadow-lg border border-blue-400">
+                    <span class="text-2xl font-extrabold text-white">G</span>
+                </div>
+                <div class="leading-tight">
+                    <h1 class="text-xl font-bold tracking-wider">GRAND BAZAAR GLOBAL</h1>
+                    <p class="text-xs text-slate-400 uppercase tracking-widest">Endüstriyel Tedarik</p>
                 </div>
             </div>
-            <div class="hidden md:flex space-x-6 text-sm font-medium">
-                <a href="#" class="hover:text-blue-400 transition">Products</a>
-                <a href="#" class="hover:text-blue-400 transition">Bulk Order</a>
-                <a href="#" class="hover:text-blue-400 transition">Contact</a>
+            
+            <div class="flex space-x-6 text-sm font-medium text-slate-300">
+                <a href="#" class="hover:text-white transition-colors">Ürünler</a>
+                <a href="#" class="hover:text-white transition-colors">Kurumsal</a>
+                <a href="#" class="hover:text-white transition-colors border border-slate-500 px-4 py-1 rounded hover:border-white">İletişim</a>
             </div>
         </div>
     </nav>
 
-    <header class="bg-white border-b border-gray-200 py-16">
-        <div class="container mx-auto px-4 text-center">
-            <h2 class="text-3xl md:text-5xl font-bold text-slate-900 mb-4">
-                Global Tedarik, Yerel Güven.
+    <header class="relative bg-white border-b border-slate-200 overflow-hidden">
+        <div class="absolute inset-0 bg-slate-50 opacity-50 z-0"></div> <div class="container mx-auto px-4 py-20 relative z-10 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-blue-100 text-blue-800 text-xs font-bold mb-6 tracking-wide">
+                GLOBAL TİCARET STANDARDI
+            </span>
+            <h2 class="text-4xl md:text-6xl font-extrabold text-slate-900 mb-4 tracking-tight">
+                Premium Teknik Malzemeler <br> <span class="text-blue-700">& Kimyasal Çözümler</span>
             </h2>
-            <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
-                450+ Kalem Endüstriyel Ürün, Kimyasal Çözümler ve Teknik Donanım.
-                <br>Tek tıkla, global standartlarda tedarik.
+            <p class="text-lg text-slate-600 mb-10 max-w-2xl mx-auto font-light">
+                Endüstriyel standartlarda 450+ kalem ürün. Laboratuvar kimyasallarından elektronik onarım donanımlarına kadar tek noktadan tedarik.
             </p>
-            
-            <div class="max-w-xl mx-auto relative">
-                <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                    <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+
+            <div class="max-w-2xl mx-auto relative shadow-2xl rounded-xl">
+                <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                    <svg class="w-6 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
                 </div>
                 <input type="text" 
-                       class="block w-full pl-10 pr-4 py-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 shadow-sm" 
-                       placeholder="SKU veya Ürün Ara (Örn: GBG-KIM-SOL-202)...">
-                <button class="absolute right-2 top-2 bottom-2 bg-blue-600 hover:bg-blue-700 text-white px-6 rounded-md font-medium transition">
-                    Ara
+                       class="block w-full pl-12 pr-40 py-5 bg-white border border-slate-200 rounded-xl text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-4 focus:ring-blue-500/20 text-lg" 
+                       placeholder="SKU ile arama (örneğin, GBG-KIM-SOL-001)...">
+                <button class="absolute right-2 top-2 bottom-2 bg-gbg-navy hover:bg-slate-800 text-white px-6 rounded-lg font-bold transition-all duration-200">
+                    ARA
                 </button>
             </div>
-            <p class="mt-3 text-xs text-gray-500">MİKS SHOP ve GBG Güvencesiyle</p>
+            
+            <div class="mt-8">
+                <button class="text-blue-700 font-semibold hover:text-blue-900 flex items-center justify-center mx-auto group">
+                    <svg class="w-5 h-5 mr-2 group-hover:translate-y-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    Tam Kataloğu İndir (450+ Ürün)
+                </button>
+            </div>
         </div>
     </header>
 
-    <section class="py-10 bg-slate-50">
-        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
-            <div class="p-6 bg-white rounded-xl shadow-sm border border-gray-100">
-                <div class="text-blue-600 mb-3 text-2xl">📦</div>
-                <h3 class="font-bold text-gray-900">Hızlı Gönderim</h3>
-                <p class="text-sm text-gray-500">Stoktan aynı gün kargo avantajı.</p>
+    <section class="py-12 bg-slate-900 text-white border-t border-b border-slate-800">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div class="p-4">
+                <div class="text-4xl mb-4">🌍</div>
+                <h3 class="text-xl font-bold mb-2">Küresel Gönderme</h3>
+                <p class="text-slate-400 text-sm">Dünyanın her yerine güvenli ve hızlı lojistik ağı.</p>
             </div>
-            <div class="p-6 bg-white rounded-xl shadow-sm border border-gray-100">
-                <div class="text-blue-600 mb-3 text-2xl">🛡️</div>
-                <h3 class="font-bold text-gray-900">Onaylı Kalite</h3>
-                <p class="text-sm text-gray-500">Test edilmiş, endüstriyel standart.</p>
+            <div class="p-4 border-l border-r border-slate-800">
+                <div class="text-4xl mb-4">✅</div>
+                <h3 class="text-xl font-bold mb-2">Doğrulanmış Kalite</h3>
+                <p class="text-slate-400 text-sm">Her ürün GBG kalite kontrol ekibi tarafından test edilir.</p>
             </div>
-            <div class="p-6 bg-white rounded-xl shadow-sm border border-gray-100">
-                <div class="text-blue-600 mb-3 text-2xl">💼</div>
-                <h3 class="font-bold text-gray-900">Toptan Satış</h3>
-                <p class="text-sm text-gray-500">İşletmeler için özel fiyatlandırma.</p>
+            <div class="p-4">
+                <div class="text-4xl mb-4">📉</div>
+                <h3 class="text-xl font-bold mb-2">Toptan Fiyatlandırma</h3>
+                <p class="text-slate-400 text-sm">İşletmeler için rekabetçi B2B fiyat avantajları.</p>
             </div>
         </div>
     </section>
 
-    <section class="container mx-auto px-4 py-12">
-        <div class="flex justify-between items-end mb-8">
-            <h3 class="text-2xl font-bold text-gray-900">Öne Çıkan Ürünler</h3>
-            <a href="#" class="text-blue-600 font-medium hover:underline">Tüm Kataloğu İndir (PDF) &rarr;</a>
+    <section class="container mx-auto px-4 py-16">
+        <div class="flex justify-between items-end mb-10 border-b border-slate-200 pb-4">
+            <div>
+                <h3 class="text-3xl font-bold text-slate-900">Öne Çıkan Envanter</h3>
+                <p class="text-slate-500 mt-1">Son eklenen teknik ve kimyasal stoklar</p>
+            </div>
+            <a href="#" class="text-blue-600 font-semibold hover:text-blue-800 text-sm">Tümünü Gör &rarr;</a>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             
-            <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition border border-gray-200 overflow-hidden group">
-                <div class="h-48 bg-gray-100 flex items-center justify-center text-gray-400 group-hover:bg-blue-50 transition">
-                    <span class="text-4xl">🧪</span>
+            <div class="group bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200 overflow-hidden">
+                <div class="h-56 bg-slate-100 flex items-center justify-center relative">
+                    <span class="text-6xl group-hover:scale-110 transition-transform duration-300">🧪</span>
+                    <span class="absolute top-4 right-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded">STOKTA</span>
                 </div>
                 <div class="p-6">
-                    <span class="inline-block px-2 py-1 text-xs font-semibold text-blue-600 bg-blue-100 rounded-full mb-2">KIMYA</span>
-                    <h4 class="text-lg font-bold text-gray-900 mb-1">Organic Synthesis Solvent (THF)</h4>
-                    <p class="text-xs text-gray-500 font-mono mb-4">SKU: GBG-KIM-SOL-202</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-gray-900 font-bold">Stokta Var</span>
-                        <button class="px-4 py-2 bg-slate-900 text-white text-sm rounded hover:bg-slate-800">Detay Gör</button>
+                    <div class="text-xs font-bold text-blue-600 mb-1">KİMYASAL / SOLVENT</div>
+                    <h4 class="text-lg font-bold text-slate-900 mb-2">Organik Sentez Çözücüsü (THF)</h4>
+                    <div class="bg-slate-50 p-2 rounded border border-slate-100 font-mono text-xs text-slate-500 mb-4 flex justify-between">
+                        <span>SKU:</span>
+                        <span class="font-bold text-slate-700">GBG-KIM-SOL-202</span>
                     </div>
+                    <button class="w-full bg-slate-900 text-white py-2 rounded-lg font-medium hover:bg-blue-700 transition">Detayları İncele</button>
                 </div>
             </div>
 
-            <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition border border-gray-200 overflow-hidden group">
-                <div class="h-48 bg-gray-100 flex items-center justify-center text-gray-400 group-hover:bg-blue-50 transition">
-                    <span class="text-4xl">⚖️</span>
+            <div class="group bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200 overflow-hidden">
+                <div class="h-56 bg-slate-100 flex items-center justify-center relative">
+                    <span class="text-6xl group-hover:scale-110 transition-transform duration-300">⚖️</span>
+                    <span class="absolute top-4 right-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded">STOKTA</span>
                 </div>
                 <div class="p-6">
-                    <span class="inline-block px-2 py-1 text-xs font-semibold text-green-600 bg-green-100 rounded-full mb-2">LAB</span>
-                    <h4 class="text-lg font-bold text-gray-900 mb-1">High-Precision Lab Scale</h4>
-                    <p class="text-xs text-gray-500 font-mono mb-4">SKU: GBG-LAB-EQ-500</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-gray-900 font-bold">Stokta Var</span>
-                        <button class="px-4 py-2 bg-slate-900 text-white text-sm rounded hover:bg-slate-800">Detay Gör</button>
+                    <div class="text-xs font-bold text-purple-600 mb-1">LABORATUVAR / EKİPMAN</div>
+                    <h4 class="text-lg font-bold text-slate-900 mb-2">Yüksek Hassasiyetli Lab Ölçeği</h4>
+                    <div class="bg-slate-50 p-2 rounded border border-slate-100 font-mono text-xs text-slate-500 mb-4 flex justify-between">
+                        <span>SKU:</span>
+                        <span class="font-bold text-slate-700">GBG-LAB-EQ-500</span>
                     </div>
+                    <button class="w-full bg-slate-900 text-white py-2 rounded-lg font-medium hover:bg-blue-700 transition">Detayları İncele</button>
                 </div>
             </div>
 
-            <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition border border-gray-200 overflow-hidden group">
-                <div class="h-48 bg-gray-100 flex items-center justify-center text-gray-400 group-hover:bg-blue-50 transition">
-                    <span class="text-4xl">📱</span>
+            <div class="group bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200 overflow-hidden">
+                <div class="h-56 bg-slate-100 flex items-center justify-center relative">
+                    <span class="text-6xl group-hover:scale-110 transition-transform duration-300">📱</span>
+                    <span class="absolute top-4 right-4 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded">SINIRLI STOK</span>
                 </div>
                 <div class="p-6">
-                    <span class="inline-block px-2 py-1 text-xs font-semibold text-purple-600 bg-purple-100 rounded-full mb-2">FIX</span>
-                    <h4 class="text-lg font-bold text-gray-900 mb-1">Xiaomi Repair Kit (Pro)</h4>
-                    <p class="text-xs text-gray-500 font-mono mb-4">SKU: GBG-ELE-FIX-011</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-gray-900 font-bold">Stokta Var</span>
-                        <button class="px-4 py-2 bg-slate-900 text-white text-sm rounded hover:bg-slate-800">Detay Gör</button>
+                    <div class="text-xs font-bold text-orange-600 mb-1">ELEKTRONİK / TAMİR</div>
+                    <h4 class="text-lg font-bold text-slate-900 mb-2">Xiaomi Onarım Kiti (Pro Set)</h4>
+                    <div class="bg-slate-50 p-2 rounded border border-slate-100 font-mono text-xs text-slate-500 mb-4 flex justify-between">
+                        <span>SKU:</span>
+                        <span class="font-bold text-slate-700">GBG-ELE-FIX-011</span>
                     </div>
+                    <button class="w-full bg-slate-900 text-white py-2 rounded-lg font-medium hover:bg-blue-700 transition">Detayları İncele</button>
+                </div>
+            </div>
+
+             <div class="group bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200 overflow-hidden">
+                <div class="h-56 bg-slate-100 flex items-center justify-center relative">
+                    <span class="text-6xl group-hover:scale-110 transition-transform duration-300">🔌</span>
+                    <span class="absolute top-4 right-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded">STOKTA</span>
+                </div>
+                <div class="p-6">
+                    <div class="text-xs font-bold text-red-600 mb-1">ELEKTRONİK / DONANIM</div>
+                    <h4 class="text-lg font-bold text-slate-900 mb-2">Digital Multimetre (Endüstriyel)</h4>
+                    <div class="bg-slate-50 p-2 rounded border border-slate-100 font-mono text-xs text-slate-500 mb-4 flex justify-between">
+                        <span>SKU:</span>
+                        <span class="font-bold text-slate-700">GBG-ELE-TEST-101</span>
+                    </div>
+                    <button class="w-full bg-slate-900 text-white py-2 rounded-lg font-medium hover:bg-blue-700 transition">Detayları İncele</button>
                 </div>
             </div>
 
         </div>
     </section>
 
-    <footer class="bg-slate-900 text-white py-8 mt-12">
-        <div class="container mx-auto px-4 text-center">
-            <p class="mb-4 text-gray-400">&copy; 2026 Grand Bazaar Global (GBG). Tüm hakları saklıdır.</p>
-            <div class="flex justify-center space-x-4 text-sm text-gray-500">
-                <a href="#" class="hover:text-white">Gizlilik</a>
-                <span>|</span>
-                <a href="#" class="hover:text-white">Şartlar</a>
-                <span>|</span>
-                <a href="#" class="hover:text-white">İletişim</a>
+    <footer class="bg-gbg-navy text-slate-400 py-12 mt-12 border-t border-slate-800">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <h5 class="text-white font-bold text-lg mb-4">GRAND BAZAAR GLOBAL</h5>
+                    <p class="text-sm max-w-xs">Teknik tedarikte güvenilir iş ortağınız. Kimya, Elektronik ve Laboratuvar çözümleri.</p>
+                </div>
+                <div>
+                    <h6 class="text-white font-bold mb-4">Hızlı Erişim</h6>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white">Hakkımızda</a></li>
+                        <li><a href="#" class="hover:text-white">Katalog</a></li>
+                        <li><a href="#" class="hover:text-white">Toptan Satış</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h6 class="text-white font-bold mb-4">Destek</h6>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white">Sipariş Takibi</a></li>
+                        <li><a href="#" class="hover:text-white">İade Politikası</a></li>
+                        <li><a href="#" class="hover:text-white">Teknik Destek</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-xs">
+                &copy; 2026 Grand Bazaar Global. Tüm hakları saklıdır.
             </div>
         </div>
     </footer>
